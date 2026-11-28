@@ -52,11 +52,11 @@ XTST<-scale(X[tst,],center=TRUE,scale=FALSE)
 yTST<-scale(y[tst],center=TRUE,scale=FALSE)
 ```
 
-Q1) Porovide plots of the prediction accuracy in training and in testing sets (provide separate plots for each set) for Lasso and Forward regression, with the number of active predictors in the horizontal axis and prediction correlation in the vertical axis. Add in all plots as a horizontal line the prediction accuracy of the Bayesian model.
+** Q1)** Provide plots of the prediction accuracy in training and in testing sets (provide separate plots for each set) for Lasso and Forward regression, with the number of active predictors in the horizontal axis and prediction correlation in the vertical axis. Add in all plots as a horizontal line the prediction accuracy of the Bayesian model.
 
-Q2) Provide plots like the ones in Q1 of the prediction accuracy of Gradient Descent with Early Stopping (GDES) with gradient descent cycle in the horizontal axis and prediction correlation in the vertical axis. Add the prediction correlation of the Bayesian model as a horizontal line.
+**Q2)** Provide plots like the ones in Q1 of the prediction accuracy of Gradient Descent with Early Stopping (GDES) with gradient descent cycle in the horizontal axis and prediction correlation in the vertical axis. Add the prediction correlation of the Bayesian model as a horizontal line.
 
-Q3) Report a table with the maximum prediction correlation achieved in testing data for each of the methods. For the FWD and Lasso, report the number of active predictors at which the maximum happens. 
+**Q3)** Report a table with the maximum prediction correlation achieved in testing data for each of the methods. For the FWD and Lasso, report the number of active predictors at which the maximum happens. 
 
 | Method | # of active predictors  |  Pred. Correlation  |
 |--|---|---|
@@ -67,7 +67,7 @@ Q3) Report a table with the maximum prediction correlation achieved in testing d
 
 Summarize your conclussions from Q1 and Q2 in no more that four sentences.
 
-Q4) Implement a 5-CV internal to the traing set to select the optimum lambda for Lasso, the optimium early stopping for GDES and fill the following table with those results
+**Q4)** Implement a 5-CV internal to the traing set to select the optimum lambda for Lasso, the optimium early stopping for GDES and fill the following table with those results
 
 | Method | # of active predictors  |  Pred. Correlation  |
 |--|---|---|
@@ -76,4 +76,4 @@ Q4) Implement a 5-CV internal to the traing set to select the optimum lambda for
 | Bayesian  |  --- |    |
 
 
-
+**Q5)** Build an ensemble of your choice, describe how you developed it and report your resutls.
