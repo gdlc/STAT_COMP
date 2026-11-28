@@ -73,7 +73,7 @@ sum(FM$B[,1]!=0)
 which(FM$B[,1]!=0)
 ## Int
 ## 1
-At thejthstep there are jactive predictors (counting the intercept).
+At the jth step there are j active predictors (counting the intercept).
 j=4
 sum(FM$B[,j]!=0)
 ## [1] 4
