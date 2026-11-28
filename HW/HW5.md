@@ -2,9 +2,11 @@
 
 **Due:** Thursday Dec 10 5:00 pm EST
 
-This homework uses the **wheat dataset** from the BGLR package. The goal is to compare
-forward regression and LASSO along their entire solution paths, evaluating predictive
-performance using training/testing partitions.
+This homework uses the **wheat dataset** from the BGLR package. 
+
+You are asked to develop prediction model using Forward, Lasso, Ridge, a Bayesian model, and Gradient descent with early stopping.
+
+
 
 ---
 
