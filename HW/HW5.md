@@ -58,7 +58,7 @@ suppressMessages(library(BGData))
 FM=FWD(y=yTRN,X=XTRN,df=30,verbose=FALSE)
 ```
 
-The object FM$Bhas the eﬀects, rows are used for predictiors and each column gives the eﬀects on the ithstep.
+The object `FM$B` has the eﬀects, rows are used for predictiors and each column gives the eﬀects on the ithstep.
 Note that the ﬁrst row corresponds to the intercept, rows 1279-1280 contain the eﬀects of the DNA markers.
 
 ```r
