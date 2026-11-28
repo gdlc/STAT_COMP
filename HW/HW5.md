@@ -66,7 +66,7 @@ dim(FM$B)
 ## [1] 1280 31
 head(rownames(FM$B))
 ## [1] "Int" "wPt.0538" "wPt.8463" "wPt.6348" "wPt.9992" "wPt.2838"
-At the jth step there are only jpredictors in the model. Thus, in the ﬁrst column, only the intercept is
+At the $j^{th}$ step there are only $j$ predictors active in the model. Thus, in the ﬁrst column, only the intercept is
 included
 sum(FM$B[,1]!=0)
 ## [1] 1
