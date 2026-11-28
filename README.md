@@ -54,9 +54,9 @@ This GitHub serves as a repository for STT 802 and EPI 853B
 | **Cross-validation** |[CV Handout](https://github.com/gdlc/STAT_COMP/blob/master/HANDOUTS/CROSSVALIDATION.md)| [INCLASS 21](https://github.com/gdlc/STAT_COMP/blob/master/INCLASS/INCLASS_021.md) | |
 | **High-Dimensional Regression**  |[Handout](https://github.com/gdlc/STAT_COMP/blob/master/HANDOUTS/penalizedRegressions.pdf) | ||
 |   - Forward regression | | [INCLASS 22](https://github.com/gdlc/STAT_COMP/blob/master/INCLASS/INCLASS_022.md)  |  |
-|   - Penalized regression (Lasso, Ridge, and Elastic Net) | |  |  |
-|   - Bayesian regression (shrinkage and variable selection models) | |  |  |
-|   - Tree-based Algorithm, XGBoost |  [Textbook](https://www.statlearning.com/)  Chapter 8 | | |
-|   - Neural Networks and Deep Learning| [Textbook](https://www.statlearning.com/)  Chapter 10| |  |
-|**Final Exam:**|	Mon Dec 14, 2026 3:10PM-5:10PM in our regular clasroom| | |
+|   - Penalized regression (Lasso, Ridge, and Elastic Net) (Monday Nov 30)| INCLASS 23 |  [HW5] |  |
+|   - Bayesian regression (shrinkage and variable selection models) (Wed Dec 2) | INCLASS 24 |  |  |
+|   - Gradient Descent w/early stopping (Mon Dec 7) | |  INCLASS 25 |  |
+|   - Tree-based Algorithms, XGBoost  (Wed Dec 9th) |  [Textbook](https://www.statlearning.com/)  Chapter 8 | INCLASS 26| |
+|**Final Exam:**|	Mon Dec 14, 2026 3:10PM-5:10PM in our regular classroom| | |
 
