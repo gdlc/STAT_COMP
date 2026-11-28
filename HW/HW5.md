@@ -18,13 +18,13 @@ each inbred line the data set has four phenotypes (we will use just one of them)
 
 Packages and data sets
 
-To complete this HW you will need to install the BGData and BGLRR-packages.
+To complete this HW you will need to install the BGData and BGLR R-packages.
 
 ```r
 install.packages(pkg=c('BGLR','BGData'),repos='https://cran.r-project.org/',type='binary')
 ```
 
-Use the following code to load the data set into the environment. The Xmatrix has the DNA markers and the y vector will have the phenotypes.
+Use the following code to load the data set into the environment. The X matrix has the DNA markers and the y vector will have the phenotypes.
 
 ```r
 suppressMessages(library(BGLR))
