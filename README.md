@@ -13,7 +13,6 @@ This GitHub serves as a repository for STT 802 and EPI 853B
     - Harish Neelam (Fall 2024)
   - Current maintainers:
     - Gustavo de los Campos
-    - Yue Xing
 
     
 **Instructors 2026**:  Gustavo de los Campos (gustavoc@msu.edu)
