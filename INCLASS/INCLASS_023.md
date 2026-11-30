@@ -53,3 +53,6 @@ Hints:
    - If you don't provide lambda, by default, glmnet will fit the model of a grid of 100 lambda values.
    - Note that for the first lambda there may not be active predictors, so, correlation won't be defined. Make sure your code skips that to avoid getting errors.
 
+## Submission to Gradescope
+
+For your submission to grade scope provide an R-script named `assignment.R` (match case).
