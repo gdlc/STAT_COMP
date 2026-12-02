@@ -48,5 +48,23 @@ The first model leanrs the proportion of non-zero effects from the data. The sec
 
 ```r
 
+ library(BGLR)
+ LP=list( SNPS=list(X=X.TRN,model='BayesC'))
+ fm1=BGLR(y=y.TRN,ETA=LP,nIter=12000,burnIn=2000,verbose=FALSE)
+
+ LP$SNPS$probIn=1/100 # prior proportion of non-zero effects
+ LP$SNPS$counts=1e5 # large counts makes the prior more informative
+ fm2=BGLR(y=y.TRN,ETA=LP,nIter=12000,burnIn=2000,verbose=FALSE)
 
 ```
+
+You can extract the posterior probability of inclusion (PIP) for each SNP using
+
+```r
+ fm1$ETA$SNPS$d
+ fm2$ETA$SNPS$d
+```
+
+Define your discovery sets as the SNPs with PIP>0.8. Using this construct two discovery sets (DS), one for each model.
+
+Using the DS 
