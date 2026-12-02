@@ -78,3 +78,16 @@ Using the discovery sets and the estimated effects report:
  - FDP1 and FDP1 (the proportion of the discoveries that are not causal)
  - TPP1 and TPP2 (the number of true discoveries divided by the total number of causal effects)
  - COR_TST1, COR_TST2, the correlation of phenotypes and predictions in testing data for models 1 and 2.
+
+
+
+## Submission to Gradescope
+
+
+For your submission to grade scope provide an R-script named `assignment.R` (match case).
+
+Your script should report:
+
+ - FDP1, FDP2,
+ - TPP1, TPP2,
+ - COR_TST1, COR_TST2.
