@@ -3,6 +3,9 @@
 
 ### Simulating a data set
 
+The following script simulates 1,5000 genomes, each with 1,000 loci. There are 10 causal loci which, jointly, explian 25% of the variance of the phenotyped.
+
+After simulating the data set we split it inot a training (n=1,000) and a testing (n=500) set.
 ```r
 # load functions to simulate genomes under a markov process, 
 #  unrelated individuals, no inbreeding, no assortative mating, no pop. structure.
@@ -33,5 +36,17 @@ source('https://raw.githubusercontent.com/gdlc/STAT_COMP/refs/heads/master/DATA/
 
  X.TST=X[-trn,]
  y.TST=y[-trn]
+
+```
+
+## Variable selection using a Bayesian model
+
+The following script shows how to fit two Bayesian variable selection models with spike-slab priors.
+
+The first model leanrs the proportion of non-zero effects from the data. The second one uses a stronger prior assuming a highly sparse model.
+
+
+```r
+
 
 ```
