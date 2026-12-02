@@ -61,10 +61,20 @@ The first model leanrs the proportion of non-zero effects from the data. The sec
 You can extract the posterior probability of inclusion (PIP) for each SNP using
 
 ```r
- fm1$ETA$SNPS$d
- fm2$ETA$SNPS$d
+ PIP1=fm1$ETA$SNPS$d
+ PIP2=fm2$ETA$SNPS$d
 ```
 
 Define your discovery sets as the SNPs with PIP>0.8. Using this construct two discovery sets (DS), one for each model.
 
-Using the DS 
+You can extract estimated effects using this 
+
+```r
+ bHat1=fm1$ETA$SNPS$b
+ bHat2=fm2$ETA$SNPS$b
+```
+Using the discovery sets and the estimated effects report:
+
+ - FDP1 and FDP1 (the proportion of the discoveries that are not causal)
+ - TPP1 and TPP2 (the number of true discoveries divided by the total number of causal effects)
+ - COR_TST1, COR_TST2, the correlation of phenotypes and predictions in testing data for models 1 and 2.
