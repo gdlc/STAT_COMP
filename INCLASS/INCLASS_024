@@ -1,0 +1,37 @@
+## INCLASS 24: Bayesian variable selection model used for discovery and prediction
+
+
+### Simulating a data set
+
+```r
+# load functions to simulate genomes under a markov process, 
+#  unrelated individuals, no inbreeding, no assortative mating, no pop. structure.
+source('https://raw.githubusercontent.com/gdlc/STAT_COMP/refs/heads/master/DATA/simGenos.R')
+
+
+# Simulating 15000 genomes, each with 3000 loci
+ set.seed(195021)
+ X=simGeno(nLoci=1000,nInd=1500,shape1=2.5,shape2=8,Dprime=0.95)
+
+# Simulating a phenotype affected by 10 causal loci which, 
+#  collectively explain 0.25 of the phenotypic variance. 
+ causal=round(seq(from=10, to=ncol(X)-10,length=10))
+ isCausal=rep(FALSE,ncol(X))
+ isCausal[causal]=TRUE
+
+ signal=rowSums(X[,causal]) # assuming all effects equal to 1
+ R2=0.25
+ error=rnorm(sd=sqrt(var(signal)*(1-R2)/(R2)),n=nrow(X))
+ y=signal+error
+
+# trn/tst
+ trn=1:1000
+ tst=1001:1500
+
+ X.TRN=X[trn,]
+ y.TRN=y[trn]
+
+ X.TST=X[-trn,]
+ y.TST=y[-trn]
+
+```
