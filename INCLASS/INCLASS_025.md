@@ -48,12 +48,22 @@ source('https://raw.githubusercontent.com/gdlc/STAT_COMP/refs/heads/master/DATA/
    # Before proceeding, center y and X such that mean(y) is zero and colMeans(X) are also zero.
    # b0 here is the inital value
    # internally, scale LR using LR=LR/mean(diag(X'X))
-   # Return a matrix (B) with as many rows and columns in X and as many columns as nCycles+1, the first column must be b0, subsequent columns are used to store value of beta over GD cycles. 
+   # Return a matrix (B) with as many rows and columns in X and as many columns as nCycles. 
 
  }
 
 ```
 
 
-- Using the function you develped and the simulated data perform GD over 100 cycles with LR=1/30 in the training data set and find the optimal early stopping by maximizing prediction correlation in the testing set.
+- Using the function you developed and the simulated data perform GD over 100 cycles with LR=1/30 in the training data set and find the optimal early stopping by maximizing prediction correlation in the testing set.
 
+
+## Submission to Gradescope
+
+
+For your submission to grade scope provide an R-script named `assignment.R` (match case).
+
+Your script should report:
+
+ - early_stop
+ - cor_max
