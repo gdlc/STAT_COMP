@@ -44,7 +44,7 @@ source('https://raw.githubusercontent.com/gdlc/STAT_COMP/refs/heads/master/DATA/
  - Using this template, develop an R function for gradient descent with early stoping for a linear model
 
 ```r
- GD=function(X,y,LR,nCycles,b0=rep(0,ncol(X))){
+ GD=function(X,y,LR,nCycles,b=rep(0,ncol(X))){
    # Before proceeding, center y and X such that mean(y) is zero and colMeans(X) are also zero.
    # b0 here is the inital value
    # internally, scale LR using LR=LR/mean(diag(X'X))
