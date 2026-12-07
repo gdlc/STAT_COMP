@@ -46,7 +46,7 @@ source('https://raw.githubusercontent.com/gdlc/STAT_COMP/refs/heads/master/DATA/
 ```r
  GD=function(X,y,LR,nCycles,b=rep(0,ncol(X))){
    # Before proceeding, center y and X such that mean(y) is zero and colMeans(X) are also zero.
-   # b0 here is the inital value
+   # b here is the inital value
    # internally, scale LR using LR=LR/mean(diag(X'X))
    # Return a matrix (B) with as many rows and columns in X and as many columns as nCycles. 
 
