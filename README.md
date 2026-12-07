@@ -54,8 +54,8 @@ This GitHub serves as a repository for STT 802 and EPI 853B
 | **High-Dimensional Regression**  |[Handout](https://github.com/gdlc/STAT_COMP/blob/master/HANDOUTS/penalizedRegressions.pdf) | ||
 |   - Forward regression | | [INCLASS 22](https://github.com/gdlc/STAT_COMP/blob/master/INCLASS/INCLASS_022.md)  |  |
 |   - Penalized regression (Lasso, Ridge, and Elastic Net) (Monday Nov 30)| | [INCLASS 23](https://github.com/gdlc/STAT_COMP/blob/master/INCLASS/INCLASS_023.md) |  [HW5](https://github.com/gdlc/STAT_COMP/blob/master/HW/HW5.md) |  
-|   - Bayesian regression (shrinkage and variable selection models) (Wed Dec 2) | [Handout](https://github.com/gdlc/STAT_COMP/blob/master/HANDOUTS/Bayesian_shrinkage_and_variable_selection.pdf) |  INCLASS 24 |  |
-|   - Gradient Descent w/early stopping (Mon Dec 7) | |  INCLASS 25 |  |
+|   - Bayesian regression (shrinkage and variable selection models) (Wed Dec 2) | [Handout](https://github.com/gdlc/STAT_COMP/blob/master/HANDOUTS/Bayesian_shrinkage_and_variable_selection.pdf) |  [INCLASS 24](https://github.com/gdlc/STAT_COMP/blob/master/INCLASS/INCLASS_024.md) |  |
+|   - Gradient Descent w/early stopping (Mon Dec 7) | [Handout on GD](https://github.com/gdlc/STAT_COMP/blob/master/HANDOUTS/GD.pdf) |  [INCLASS 25](https://github.com/gdlc/STAT_COMP/blob/master/INCLASS/INCLASS_025.md) |  |
 |   - Tree-based Algorithms, XGBoost  (Wed Dec 9th) |  [Textbook](https://www.statlearning.com/)  Chapter 8 | INCLASS 26| |
 |**Final Exam:**|	Mon Dec 14, 2026 3:10PM-5:10PM in our regular classroom| | |
 
