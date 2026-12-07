@@ -55,7 +55,7 @@ source('https://raw.githubusercontent.com/gdlc/STAT_COMP/refs/heads/master/DATA/
 ```
 
 
-- Using the function you developed and the simulated data perform GD over 100 cycles with LR=1/30 in the training data set and find the optimal early stopping by maximizing prediction correlation in the testing set.
+- Using the function you developed and the simulated data perform GD over 100 cycles with LR=1/50 in the training data set and find the optimal early stopping by maximizing prediction correlation in the testing set.
 
 
 ## Submission to Gradescope
