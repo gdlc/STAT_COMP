@@ -2,7 +2,7 @@
 
 ### Simulating a data set
 
-The following script simulates 1,5000 genomes, each with 1,000 loci. There are 10 causal loci which, jointly, explian 25% of the variance of the phenotyped.
+The following script simulates 1,500 genomes, each with 1,000 loci. There are 10 causal loci which, jointly, explian 25% of the variance of the phenotyped.
 
 After simulating the data set we split it inot a training (n=1,000) and a testing (n=500) set.
 
@@ -12,7 +12,7 @@ After simulating the data set we split it inot a training (n=1,000) and a testin
 source('https://raw.githubusercontent.com/gdlc/STAT_COMP/refs/heads/master/DATA/simGenos.R')
 
 
-# Simulating 15000 genomes, each with 3000 loci
+# Simulating 15000 genomes, each with 1000 loci
  set.seed(195021)
  X=simGeno(nLoci=1000,nInd=1500,shape1=2.5,shape2=8,Dprime=0.95)
 
