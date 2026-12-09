@@ -137,7 +137,7 @@ Report your results in the following data frame
 
 
 ```r
- RES=data.frame(Method=c('Cross','Within','Combined','TL'),PMSE=NA)
+ RES=data.frame(Method=c('Cross','Within','Combined','TL'),COR=NA)
 ```
 
 
