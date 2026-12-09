@@ -128,7 +128,7 @@ Use: `LR=1`, `nCycles=100`, `tstPct=0.8`, and `nRep=20`.
 
 For a linear model $y=Xb+e$ estimate `b` using the following TL algorithm:
 
-  - Use the estimates from Task 1** as initial value for a
+  - Use the estimates from Task 1 as initial value for a
   - Gradient Descent with Early Stopping (GDES) algorithm run on the **target training data**.
     
 Use: `LR=1`, `nCycles=100`, `tstPct=0.8`, and `nRep=20`.
