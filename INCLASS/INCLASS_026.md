@@ -44,7 +44,7 @@ Throughout this assignment we will use the following functions that perform Grad
 
 ```r
 lmax=function(XX,nIter=10){
-	# Estimate eigenvalue of a symmetric PSD matrix by power iteration
+    # Estimate eigenvalue of a symmetric PSD matrix by power iteration
     v=rnorm(ncol(XX))
     v=v/sqrt(sum(v^2))
     for(i in seq_len(nIter)){
@@ -86,19 +86,20 @@ GD=function(X,y,b=rep(0,ncol(X)),LR=1,nCycles){
     return(B)
 }
 
-GD.CV=function(X,y,tstPct=0.8,nRep=10,nCycles=100, LR=1,b=rep(0,ncol(X))){
+GD.CV=function(X,y,tstPct=0.8,nRep=10,nCycles=100, LR=1,b=rep(0,ncol(X)),seed=sample(1000:1000000,size=1)){
+    set.seed(seed)
     # Evaluates PMSE over `nRep` training-testing paritions by GD Cycle
-	N=nrow(X)
-	nTst=round(N*tstPct,0)
-	PMSE=matrix(nrow=nCycles,ncol=nRep,NA)
+    N=nrow(X)
+    nTst=round(N*tstPct,0)
+    PMSE=matrix(nrow=nCycles,ncol=nRep,NA)
    
-	for(i in 1:nRep){
-		tst=sample(1:N,size=nTst)
-		B=GD(X[-tst,,drop=FALSE],y=y[-tst],LR=LR,b=b,nCycles=nCycles)
-		YHat=X[tst,]%*%B
-		E=y[tst]-YHat # works because YHat is sorted by column
-		PMSE[,i]=colMeans(E^2)
-	}
+    for(i in 1:nRep){
+        tst=sample(1:N,size=nTst)
+        B=GD(X[-tst,,drop=FALSE],y=y[-tst],LR=LR,b=b,nCycles=nCycles)
+        YHat=X[tst,]%*%B
+        E=y[tst]-YHat # works because YHat is sorted by column
+        PMSE[,i]=colMeans(E^2)
+    }
     PMSE=data.frame(mean=rowMeans(PMSE),sd=apply(FUN=sd,X=PMSE,MARGIN=1))
     return(list(PMSE=PMSE,ES=which.min(PMSE$mean),LR=LR))
 }
