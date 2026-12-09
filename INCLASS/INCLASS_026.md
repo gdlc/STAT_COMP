@@ -86,7 +86,7 @@ GD=function(X,y,b=rep(0,ncol(X)),LR=1,nCycles){
     return(B)
 }
 
-GD.CV=function(X,y,tstPct=0.2,nRep=10,nCycles=100, LR=1,b=rep(0,ncol(X)),seed=sample(1000:1000000,size=1)){
+GD.CV=function(X,y,tstPct=0.2,nRep=10,nCycles=100, LR=1/30,b=rep(0,ncol(X)),seed=sample(1000:1000000,size=1)){
     set.seed(seed)
     # Evaluates PMSE over `nRep` training-testing paritions by GD Cycle
     N=nrow(X)
