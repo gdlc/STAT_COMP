@@ -122,14 +122,10 @@ For all tasks use
 
 For a linear model $y=Xb+e$ estimate `b` using Gradient Descent with Early Stopping (GDES) run on  **target training data**. Use the effects estimated in the target training dataa to predict phenotypes in the target testing data set.
 
-Use: `LR=1/30`, `nCycles=100`, `tstPct=0.2`, and `nRep=20`.
-
 
 ### Task 3: Combined domain training
 
 For a linear model $y=Xb+e$ estimate `b` using Gradient Descent with Early Stopping (GDES) run on a combined data set that includes the **source and target training data**. Use the effects estimated in the target training dataa to predict phenotypes in the target testing data set.
-
-Use: `LR=1/30`, `nCycles=100`, `tstPct=0.2`, and `nRep=20`.
 
 ### Task 4: Transfer Learning
 
@@ -138,7 +134,6 @@ For a linear model $y=Xb+e$ estimate `b` using the following TL algorithm:
   - Use the estimates from Task 1 as initial value for a
   - Gradient Descent with Early Stopping (GDES) algorithm run on the **target training data**.
     
-Use: `LR=1/30`, `nCycles=100`, `tstPct=0.2`, and `nRep=20`.
 
 Report your results in the following data frame
 
