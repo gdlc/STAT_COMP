@@ -19,18 +19,21 @@ The core of the idea is as follows:
  y=wheat.Y[,3]
 
  # Clustering the data set based on the top 5 PC
- SVD=svd(X,nu=5)
- groups=kmeans(SVD$u,nstart=100,centers=2)$cluster
+  SVD=svd(X,nu=5)
+  groups=kmeans(SVD$u,nstart=100,centers=2)$cluster
+  plot(SVD$u[,1:2],col=groups*2)
 
  # Source and Target Data
- source=which(groups==2)
- target=which(groups==1)
+  source=which(groups==2)
+  target=which(groups==1)
 
- X_source=X[source,]
- y_source=y[source]
+  X_source=X[source,]
+  y_source=y[source]
 
- X_target=X[target,]
- y_target=y[target]
+  X_target=X[target,]
+  y_target=y[target]
+
+  target_tst=sample(1:nrow(X_target),size=100)
 ```
 
 
