@@ -139,3 +139,7 @@ Report your results in the following data frame
  RES=data.frame(Method=c('Cross','Within','Combined','TL'),PMSE=NA)
 ```
 
+
+## Submission to Gradescope
+
+For your submission to grade scope provide an R-script named `assignment.R` (match case).
