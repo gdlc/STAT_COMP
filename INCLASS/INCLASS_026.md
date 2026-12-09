@@ -10,6 +10,7 @@ The core of the idea is as follows:
 
 ### Data
 
+The following scripts loads a wheat data set comprising phenotypes and DNA markers for 599 wheat inbreed lines.
 
 ```r
  set.seed(195021)
@@ -35,6 +36,9 @@ The core of the idea is as follows:
 
   target_tst=sample(1:nrow(X_target),size=100)
 ```
+### Algorithms
+
+Throughout this assignment we will use the following functions that perform Gradient Descent (GD) and calibrate an early-stopping rule using training-testing partitions.
 
 
 
@@ -98,7 +102,40 @@ GD.CV=function(X,y,tstPct=0.8,nRep=10,nCycles=100, LR=1,b=rep(0,ncol(X))){
     PMSE=data.frame(mean=rowMeans(PMSE),sd=apply(FUN=sd,X=PMSE,MARGIN=1))
     return(list(PMSE=PMSE,ES=which.min(PMSE$mean),LR=LR))
 }
+```
+
+### Task 1: Cross-domain prediction
+
+For a linear model $y=Xb+e$ estimate `b` using Gradient Descent with Early Stopping (GDES) run on the **source data set**. Use the effects estimated in the source data to predict phenotypes in the target testing data set.
+
+Use: `LR=1`, `nCycles=100`, `tstPct=0.8`, and `nRep=20`.
+
+### Task 2: Within-domain prediction
+
+For a linear model $y=Xb+e$ estimate `b` using Gradient Descent with Early Stopping (GDES) run on  **target training data**. Use the effects estimated in the target training dataa to predict phenotypes in the target testing data set.
+
+Use: `LR=1`, `nCycles=100`, `tstPct=0.8`, and `nRep=20`.
 
 
+### Task 3: Combined domain training
+
+For a linear model $y=Xb+e$ estimate `b` using Gradient Descent with Early Stopping (GDES) run on a combined data set that includes the **source and target training data**. Use the effects estimated in the target training dataa to predict phenotypes in the target testing data set.
+
+Use: `LR=1`, `nCycles=100`, `tstPct=0.8`, and `nRep=20`.
+
+### Task 4: Transfer Learning
+
+For a linear model $y=Xb+e$ estimate `b` using the following TL algorithm:
+
+  - Use the estimates from Task 1** as initial value for a
+  - Gradient Descent with Early Stopping (GDES) algorithm run on the **target training data**.
+    
+Use: `LR=1`, `nCycles=100`, `tstPct=0.8`, and `nRep=20`.
+
+Report your results in the following data frame
+
+
+```r
+ RES=data.frame(Method=c('Cross','Within','Combined','TL'),PMSE=NA)
 ```
 
