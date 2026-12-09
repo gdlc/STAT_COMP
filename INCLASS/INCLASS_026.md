@@ -109,7 +109,14 @@ GD.CV=function(X,y,tstPct=0.2,nRep=10,nCycles=100, LR=1/30,b=rep(0,ncol(X)),seed
 
 For a linear model $y=Xb+e$ estimate `b` using Gradient Descent with Early Stopping (GDES) run on the **source data set**. Use the effects estimated in the source data to predict phenotypes in the target testing data set.
 
-Use: `LR=1/30`, `nCycles=100`, `tstPct=0.2`, and `nRep=20`.
+For all tasks use
+
+```r
+ LR=1/30
+ nCycles=100
+ tstPct=0.2
+ nRep=20
+```
 
 ### Task 2: Within-domain prediction
 
