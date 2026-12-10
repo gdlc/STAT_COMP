@@ -56,22 +56,23 @@ yTST<-scale(y[tst],center=TRUE,scale=FALSE)
 
 **Q2)** Provide plots like the ones in Q1 of the prediction correlation of Gradient Descent with Early Stopping (GDES) with gradient descent cycle in the horizontal axis and prediction correlation in the vertical axis. Add the prediction correlation of the Bayesian model as a horizontal line.
 
-**Q3)** Report a table with the maximum prediction correlation achieved in testing data for each of the methods. For the FWD and Lasso, report the number of active predictors at which the maximum happens. 
+**Q3)** Report a table with the maximum prediction correlation achieved in testing data for each of the methods. For the FWD and Lasso, report the number of active predictors at which the maximum happens. For GDES, report in the 2nd column the number of GD cycles at which maximum prediction correlation was achieved. 
 
-| Method | # of active predictors  |  Pred. Correlation  |
+| Method | # of active predictors or # of GD cycles  |  Pred. Correlation  |
 |--|---|---|
 | Forward  |   |    |
 | Lasso  |   |    |
+| GDES |  |  |
 | Bayesian  |  --- |    |
 
 
-Summarize your conclussions from Q1 and Q2 in no more that four sentences.
+Summarize your conclusions from Q1 and Q2 in no more that four sentences.
 
-**Q4)** Implement a 5-CV internal to the traing set to select the optimum lambda for Lasso, the optimium early stopping for GDES and fill the following table with those results
+**Q4)** Implement a 5-CV internal to the training set to select the optimum lambda for Lasso, the optimum early stopping for GDES and fill the following table with those results (for this question you don't need to consider the forward regression).
 
-| Method | # of active predictors  |  Pred. Correlation  |
+| Method | CV lambd or GD cycles |  Pred. Correlation  |
 |--|---|---|
-| Forward  |   |    |
+| GGDES  |   |    |
 | Lasso  |   |    |
 | Bayesian  |  --- |    |
 
