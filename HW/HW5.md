@@ -1,6 +1,6 @@
 # HW5: Forward Regression and LASSO Prediction Modelling
 
-**Due:** Thursday Dec 10 5:00 pm EST
+**Due:** Fr Dec 10 8:00 pm EST
 
 This homework uses the **wheat dataset** from the BGLR package. 
 
