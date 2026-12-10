@@ -24,7 +24,7 @@ To complete this HW you will need to install the BGData and BGLR R-packages.
 install.packages(pkg=c('glmnet','BGLR','BGData'),repos='https://cran.r-project.org/',type='binary')
 ```
 
-Use the following code to load the data set into the environment. The X matrix has the DNA markers and the y vector will have the phenotypes.
+Use the following code to load the data set into the environment. The `X` matrix has the DNA markers and the `y` vector will have the phenotypes.
 
 ```r
 suppressMessages(library(BGLR))
