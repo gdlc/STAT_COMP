@@ -40,7 +40,7 @@ str(y)
 
 In the HW, we will build prediction models using forward (FWD) regression and Lasso. We will compare these two methods based on their prediction accuracy in testing data.
 
-For Questions 1 and 2 use this training-testing partition.
+For questions 1 to 4 use the following training-testing partition.
 
 ```r
 N<-nrow(X) ; p<-ncol(X)
@@ -66,15 +66,15 @@ yTST<-scale(y[tst],center=TRUE,scale=FALSE)
 | Bayesian  |  --- |    |
 
 
-Summarize your conclusions from Q1 and Q2 in no more that four sentences.
+Summarize your conclusions from Q1-Q3 in no more that four sentences.
 
-**Q4)** Implement a 5-CV internal to the training set to select the optimum lambda for Lasso, the optimum early stopping for GDES and fill the following table with those results (for this question you don't need to consider the forward regression).
+**Q4)** Implement a 5-CV internal to the training set (i.e., do not use the testing data defined above until the final evaluation of predictive ability) to select the optimum lambda for Lasso and the optimum early stopping for GDES. Fill the following table with those results (for this question you don't need to consider the forward regression). 
 
-| Method | CV lambd or GD cycles |  Pred. Correlation  |
+| Method | CV lambda or GD cycles |  Pred. Correlation  |
 |--|---|---|
 | GDES  |   |    |
 | Lasso  |   |    |
-| Bayesian  |  --- |    |
 
 
-**Q5)** Build an ensemble of your choice, describe how you developed it and report your resutls.
+
+
