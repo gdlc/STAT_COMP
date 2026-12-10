@@ -72,7 +72,7 @@ Summarize your conclusions from Q1 and Q2 in no more that four sentences.
 
 | Method | CV lambd or GD cycles |  Pred. Correlation  |
 |--|---|---|
-| GGDES  |   |    |
+| GDES  |   |    |
 | Lasso  |   |    |
 | Bayesian  |  --- |    |
 
